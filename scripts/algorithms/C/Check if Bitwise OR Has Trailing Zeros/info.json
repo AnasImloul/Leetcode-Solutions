@@ -1,0 +1,11 @@
+{
+    "id": "2980",
+    "name": "Check if Bitwise OR Has Trailing Zeros",
+    "url": "https://leetcode.com/problems/check-if-bitwise-or-has-trailing-zeros",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
