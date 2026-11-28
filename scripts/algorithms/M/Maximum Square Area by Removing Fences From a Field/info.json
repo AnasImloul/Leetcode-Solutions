@@ -1,0 +1,11 @@
+{
+    "id": "2975",
+    "name": "Maximum Square Area by Removing Fences From a Field",
+    "url": "https://leetcode.com/problems/maximum-square-area-by-removing-fences-from-a-field",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
