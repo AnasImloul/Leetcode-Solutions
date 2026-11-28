@@ -1,0 +1,11 @@
+{
+    "id": "2972",
+    "name": "Count the Number of Incremovable Subarrays II",
+    "url": "https://leetcode.com/problems/count-the-number-of-incremovable-subarrays-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
