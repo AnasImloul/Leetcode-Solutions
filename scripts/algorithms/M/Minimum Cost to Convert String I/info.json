@@ -1,0 +1,11 @@
+{
+    "id": "2976",
+    "name": "Minimum Cost to Convert String I",
+    "url": "https://leetcode.com/problems/minimum-cost-to-convert-string-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
