@@ -1,0 +1,11 @@
+{
+    "id": "2982",
+    "name": "Find Longest Special Substring That Occurs Thrice II",
+    "url": "https://leetcode.com/problems/find-longest-special-substring-that-occurs-thrice-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
