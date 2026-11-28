@@ -1,0 +1,11 @@
+{
+    "id": "2974",
+    "name": "Minimum Number Game",
+    "url": "https://leetcode.com/problems/minimum-number-game",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
