@@ -1,0 +1,11 @@
+{
+    "id": "2973",
+    "name": "Find Number of Coins to Place in Tree Nodes",
+    "url": "https://leetcode.com/problems/find-number-of-coins-to-place-in-tree-nodes",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
