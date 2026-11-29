@@ -1,0 +1,11 @@
+{
+    "id": "3001",
+    "name": "Minimum Moves to Capture The Queen",
+    "url": "https://leetcode.com/problems/minimum-moves-to-capture-the-queen",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
