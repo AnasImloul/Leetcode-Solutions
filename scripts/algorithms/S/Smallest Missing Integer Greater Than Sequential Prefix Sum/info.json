@@ -1,0 +1,11 @@
+{
+    "id": "2996",
+    "name": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+    "url": "https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
