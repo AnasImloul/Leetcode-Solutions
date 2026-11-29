@@ -1,0 +1,11 @@
+{
+    "id": "2998",
+    "name": "Minimum Number of Operations to Make X and Y Equal",
+    "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-x-and-y-equal",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
