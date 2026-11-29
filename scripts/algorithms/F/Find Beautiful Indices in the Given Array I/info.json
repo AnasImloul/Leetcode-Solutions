@@ -1,0 +1,11 @@
+{
+    "id": "3006",
+    "name": "Find Beautiful Indices in the Given Array I",
+    "url": "https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
