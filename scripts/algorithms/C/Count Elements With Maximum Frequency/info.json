@@ -1,0 +1,11 @@
+{
+    "id": "3005",
+    "name": "Count Elements With Maximum Frequency",
+    "url": "https://leetcode.com/problems/count-elements-with-maximum-frequency",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
