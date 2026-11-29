@@ -1,0 +1,11 @@
+{
+    "id": "3002",
+    "name": "Maximum Size of a Set After Removals",
+    "url": "https://leetcode.com/problems/maximum-size-of-a-set-after-removals",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
