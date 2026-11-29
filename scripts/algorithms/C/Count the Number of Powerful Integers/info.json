@@ -1,0 +1,11 @@
+{
+    "id": "2999",
+    "name": "Count the Number of Powerful Integers",
+    "url": "https://leetcode.com/problems/count-the-number-of-powerful-integers",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
