@@ -1,0 +1,11 @@
+{
+    "id": "2983",
+    "name": "Palindrome Rearrangement Queries",
+    "url": "https://leetcode.com/problems/palindrome-rearrangement-queries",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
