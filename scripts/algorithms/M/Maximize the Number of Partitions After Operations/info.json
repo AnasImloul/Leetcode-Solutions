@@ -1,0 +1,11 @@
+{
+    "id": "3003",
+    "name": "Maximize the Number of Partitions After Operations",
+    "url": "https://leetcode.com/problems/maximize-the-number-of-partitions-after-operations",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
