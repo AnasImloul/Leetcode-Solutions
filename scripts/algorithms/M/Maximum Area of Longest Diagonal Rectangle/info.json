@@ -1,0 +1,11 @@
+{
+    "id": "3000",
+    "name": "Maximum Area of Longest Diagonal Rectangle",
+    "url": "https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
