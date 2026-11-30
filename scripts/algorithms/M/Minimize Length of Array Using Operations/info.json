@@ -1,0 +1,11 @@
+{
+    "id": "3012",
+    "name": "Minimize Length of Array Using Operations",
+    "url": "https://leetcode.com/problems/minimize-length-of-array-using-operations",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
