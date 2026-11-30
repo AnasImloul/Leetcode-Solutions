@@ -1,3 +1,5 @@
+// Runtime: 2 ms (Top 5.20%) | Memory: 55.90 MB (Top 21.19%)
+
 var letterCombinations = function(digits) {
   if(!digits) return []
   let res = []
