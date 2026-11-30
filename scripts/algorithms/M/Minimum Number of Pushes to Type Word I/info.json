@@ -1,0 +1,11 @@
+{
+    "id": "3014",
+    "name": "Minimum Number of Pushes to Type Word I",
+    "url": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
