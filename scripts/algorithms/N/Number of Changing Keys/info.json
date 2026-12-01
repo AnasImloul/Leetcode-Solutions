@@ -1,0 +1,11 @@
+{
+    "id": "3019",
+    "name": "Number of Changing Keys",
+    "url": "https://leetcode.com/problems/number-of-changing-keys",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
