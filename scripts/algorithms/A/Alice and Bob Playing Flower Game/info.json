@@ -1,0 +1,11 @@
+{
+    "id": "3021",
+    "name": "Alice and Bob Playing Flower Game",
+    "url": "https://leetcode.com/problems/alice-and-bob-playing-flower-game",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
