@@ -1,0 +1,11 @@
+{
+    "id": "3020",
+    "name": "Find the Maximum Number of Elements in Subset",
+    "url": "https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
