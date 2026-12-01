@@ -1,3 +1,5 @@
+// Runtime: 18 ms (Top 47.38%) | Memory: 62.90 MB (Top 11.98%)
+
 var fourSum = function(nums, target) {
     nums.sort((a, b) => a - b);
     const res = [];
