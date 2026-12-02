@@ -1,0 +1,11 @@
+{
+    "id": "3025",
+    "name": "Find the Number of Ways to Place People I",
+    "url": "https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
