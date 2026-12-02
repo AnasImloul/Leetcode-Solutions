@@ -1,0 +1,11 @@
+{
+    "id": "3031",
+    "name": "Minimum Time to Revert Word to Initial State II",
+    "url": "https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
