@@ -1,0 +1,11 @@
+{
+    "id": "3026",
+    "name": "Maximum Good Subarray Sum",
+    "url": "https://leetcode.com/problems/maximum-good-subarray-sum",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
