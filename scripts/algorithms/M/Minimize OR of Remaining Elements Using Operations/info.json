@@ -1,0 +1,11 @@
+{
+    "id": "3022",
+    "name": "Minimize OR of Remaining Elements Using Operations",
+    "url": "https://leetcode.com/problems/minimize-or-of-remaining-elements-using-operations",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
