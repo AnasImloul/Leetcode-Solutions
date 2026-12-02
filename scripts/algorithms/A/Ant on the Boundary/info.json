@@ -1,0 +1,11 @@
+{
+    "id": "3028",
+    "name": "Ant on the Boundary",
+    "url": "https://leetcode.com/problems/ant-on-the-boundary",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
