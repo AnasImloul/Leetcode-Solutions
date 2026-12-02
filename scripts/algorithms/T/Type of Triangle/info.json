@@ -1,0 +1,11 @@
+{
+    "id": "3024",
+    "name": "Type of Triangle",
+    "url": "https://leetcode.com/problems/type-of-triangle",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
