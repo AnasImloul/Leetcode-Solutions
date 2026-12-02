@@ -1,0 +1,11 @@
+{
+    "id": "3030",
+    "name": "Find the Grid of Region Average",
+    "url": "https://leetcode.com/problems/find-the-grid-of-region-average",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
