@@ -1,3 +1,5 @@
+# Runtime: 768 ms (Top 7.01%) | Memory: 19.20 MB (Top 82.15%)
+
 class Solution:
     def fourSum(self, nums: List[int], target: int) -> List[List[int]]:
         
@@ -29,5 +31,3 @@ class Solution:
         return res
         
         # An Upvote will be encouraging
-                    
-        
