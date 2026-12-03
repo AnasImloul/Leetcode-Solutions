@@ -1,0 +1,11 @@
+{
+    "id": "3043",
+    "name": "Find the Length of the Longest Common Prefix",
+    "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
