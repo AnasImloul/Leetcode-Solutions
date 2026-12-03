@@ -1,0 +1,11 @@
+{
+    "id": "3044",
+    "name": "Most Frequent Prime",
+    "url": "https://leetcode.com/problems/most-frequent-prime",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
