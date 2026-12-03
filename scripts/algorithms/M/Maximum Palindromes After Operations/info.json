@@ -1,0 +1,11 @@
+{
+    "id": "3035",
+    "name": "Maximum Palindromes After Operations",
+    "url": "https://leetcode.com/problems/maximum-palindromes-after-operations",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
