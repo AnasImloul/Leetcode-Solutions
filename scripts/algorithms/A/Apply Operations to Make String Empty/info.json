@@ -1,0 +1,11 @@
+{
+    "id": "3039",
+    "name": "Apply Operations to Make String Empty",
+    "url": "https://leetcode.com/problems/apply-operations-to-make-string-empty",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
