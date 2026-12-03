@@ -1,36 +1,26 @@
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     ListNode *next;
- *     ListNode() : val(0), next(nullptr) {}
- *     ListNode(int x) : val(x), next(nullptr) {}
- *     ListNode(int x, ListNode *next) : val(x), next(next) {}
- * };
- */
+// Runtime: 0 ms (Top 100.00%) | Memory: 14.80 MB (Top 67.51%)
+
 class Solution {
 public:
     ListNode* removeNthFromEnd(ListNode* head, int n) {
-        ListNode* n1 = new ListNode();
-         ListNode *temp=head;
-         ListNode *p=head;
-        ListNode *q=n1;
-        n1->next=head;
-        int count;
-        while(temp)
-        { 
-         
-            if(n>0){
-                n--;
-            }
-            else if(n==0){
-            cout<val;
-            p=p->next;
-            q=q->next;
-            }
-               temp=temp->next;
+        ListNode* dummy = new ListNode(0);
+        dummy->next = head;
+        ListNode* first = dummy;
+        ListNode* second = dummy;
+
+        for (int i = 0; i <= n; ++i) {
+            first = first->next;
         }
-        q->next=p->next;
-        delete p;
-    return n1->next;
+
+        while (first != nullptr) {
+            first = first->next;
+            second = second->next;
+        }
+
+        ListNode* temp = second->next;
+        second->next = second->next->next;
+        delete temp;
+
+        return dummy->next;
     }
 };
