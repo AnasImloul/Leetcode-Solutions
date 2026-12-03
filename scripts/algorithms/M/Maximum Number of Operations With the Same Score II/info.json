@@ -1,0 +1,11 @@
+{
+    "id": "3040",
+    "name": "Maximum Number of Operations With the Same Score II",
+    "url": "https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
