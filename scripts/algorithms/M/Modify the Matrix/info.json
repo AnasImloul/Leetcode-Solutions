@@ -1,0 +1,11 @@
+{
+    "id": "3033",
+    "name": "Modify the Matrix",
+    "url": "https://leetcode.com/problems/modify-the-matrix",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
