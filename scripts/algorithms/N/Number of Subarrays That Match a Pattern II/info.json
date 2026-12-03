@@ -1,0 +1,11 @@
+{
+    "id": "3036",
+    "name": "Number of Subarrays That Match a Pattern II",
+    "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
