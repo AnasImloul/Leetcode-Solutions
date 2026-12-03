@@ -1,0 +1,11 @@
+{
+    "id": "3041",
+    "name": "Maximize Consecutive Elements in an Array After Modification",
+    "url": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
