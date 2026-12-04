@@ -1,0 +1,11 @@
+{
+    "id": "3071",
+    "name": "Minimum Operations to Write the Letter Y on a Grid",
+    "url": "https://leetcode.com/problems/minimum-operations-to-write-the-letter-y-on-a-grid",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
