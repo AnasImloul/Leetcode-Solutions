@@ -1,0 +1,11 @@
+{
+    "id": "3068",
+    "name": "Find the Maximum Sum of Node Values",
+    "url": "https://leetcode.com/problems/find-the-maximum-sum-of-node-values",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
