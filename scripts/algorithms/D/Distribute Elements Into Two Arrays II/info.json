@@ -1,0 +1,11 @@
+{
+    "id": "3072",
+    "name": "Distribute Elements Into Two Arrays II",
+    "url": "https://leetcode.com/problems/distribute-elements-into-two-arrays-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
