@@ -1,0 +1,11 @@
+{
+    "id": "3065",
+    "name": "Minimum Operations to Exceed Threshold Value I",
+    "url": "https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
