@@ -1,0 +1,11 @@
+{
+    "id": "3047",
+    "name": "Find the Largest Area of Square Inside Two Rectangles",
+    "url": "https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
