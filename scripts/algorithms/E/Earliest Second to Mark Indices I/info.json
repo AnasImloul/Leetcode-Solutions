@@ -1,0 +1,11 @@
+{
+    "id": "3048",
+    "name": "Earliest Second to Mark Indices I",
+    "url": "https://leetcode.com/problems/earliest-second-to-mark-indices-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
