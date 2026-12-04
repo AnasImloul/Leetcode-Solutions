@@ -1,0 +1,11 @@
+{
+    "id": "3884",
+    "name": "First Matching Character From Both Ends",
+    "url": "https://leetcode.com/problems/first-matching-character-from-both-ends",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
