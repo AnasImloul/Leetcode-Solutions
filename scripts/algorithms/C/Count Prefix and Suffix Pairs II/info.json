@@ -1,0 +1,11 @@
+{
+    "id": "3045",
+    "name": "Count Prefix and Suffix Pairs II",
+    "url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
