@@ -1,0 +1,11 @@
+{
+    "id": "3074",
+    "name": "Apple Redistribution into Boxes",
+    "url": "https://leetcode.com/problems/apple-redistribution-into-boxes",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
