@@ -1,0 +1,11 @@
+{
+    "id": "3077",
+    "name": "Maximum Strength of K Disjoint Subarrays",
+    "url": "https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
