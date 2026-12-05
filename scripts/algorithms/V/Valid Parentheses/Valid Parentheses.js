@@ -1,3 +1,4 @@
+// Runtime: 2 ms (Top 83.87%) | Memory: 59.30 MB (Top 15.09%)
 
 var isValid = function(s) {   
     const stack = [];
@@ -20,4 +21,3 @@ var isValid = function(s) {
     
     return stack.length === 0;
 };
-
