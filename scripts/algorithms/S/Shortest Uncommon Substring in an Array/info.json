@@ -1,0 +1,11 @@
+{
+    "id": "3076",
+    "name": "Shortest Uncommon Substring in an Array",
+    "url": "https://leetcode.com/problems/shortest-uncommon-substring-in-an-array",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
