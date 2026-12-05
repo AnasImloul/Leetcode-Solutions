@@ -1,0 +1,11 @@
+{
+    "id": "3075",
+    "name": "Maximize Happiness of Selected Children",
+    "url": "https://leetcode.com/problems/maximize-happiness-of-selected-children",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
