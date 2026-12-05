@@ -1,0 +1,11 @@
+{
+    "id": "3081",
+    "name": "Replace Question Marks in String to Minimize Its Value",
+    "url": "https://leetcode.com/problems/replace-question-marks-in-string-to-minimize-its-value",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
