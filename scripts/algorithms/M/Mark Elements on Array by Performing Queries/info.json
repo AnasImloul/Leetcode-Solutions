@@ -1,0 +1,11 @@
+{
+    "id": "3080",
+    "name": "Mark Elements on Array by Performing Queries",
+    "url": "https://leetcode.com/problems/mark-elements-on-array-by-performing-queries",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
