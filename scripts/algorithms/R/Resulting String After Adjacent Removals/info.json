@@ -1,0 +1,11 @@
+{
+    "id": "3561",
+    "name": "Resulting String After Adjacent Removals",
+    "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
