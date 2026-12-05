@@ -1,0 +1,11 @@
+{
+    "id": "3079",
+    "name": "Find the Sum of Encrypted Integers",
+    "url": "https://leetcode.com/problems/find-the-sum-of-encrypted-integers",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
