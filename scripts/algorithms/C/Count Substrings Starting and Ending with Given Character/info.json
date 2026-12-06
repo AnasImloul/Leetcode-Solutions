@@ -1,0 +1,11 @@
+{
+    "id": "3084",
+    "name": "Count Substrings Starting and Ending with Given Character",
+    "url": "https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
