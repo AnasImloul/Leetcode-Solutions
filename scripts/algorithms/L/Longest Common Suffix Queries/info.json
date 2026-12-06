@@ -1,0 +1,11 @@
+{
+    "id": "3093",
+    "name": "Longest Common Suffix Queries",
+    "url": "https://leetcode.com/problems/longest-common-suffix-queries",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
