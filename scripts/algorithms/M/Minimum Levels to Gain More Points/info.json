@@ -1,0 +1,11 @@
+{
+    "id": "3096",
+    "name": "Minimum Levels to Gain More Points",
+    "url": "https://leetcode.com/problems/minimum-levels-to-gain-more-points",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
