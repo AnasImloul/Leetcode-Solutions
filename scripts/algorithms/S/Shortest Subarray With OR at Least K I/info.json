@@ -1,0 +1,11 @@
+{
+    "id": "3095",
+    "name": "Shortest Subarray With OR at Least K I",
+    "url": "https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
