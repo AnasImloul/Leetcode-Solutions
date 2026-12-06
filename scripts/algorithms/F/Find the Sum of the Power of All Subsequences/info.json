@@ -1,0 +1,11 @@
+{
+    "id": "3082",
+    "name": "Find the Sum of the Power of All Subsequences",
+    "url": "https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
