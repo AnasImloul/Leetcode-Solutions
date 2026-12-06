@@ -1,0 +1,11 @@
+{
+    "id": "3090",
+    "name": "Maximum Length Substring With Two Occurrences",
+    "url": "https://leetcode.com/problems/maximum-length-substring-with-two-occurrences",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
