@@ -1,0 +1,11 @@
+{
+    "id": "3086",
+    "name": "Minimum Moves to Pick K Ones",
+    "url": "https://leetcode.com/problems/minimum-moves-to-pick-k-ones",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
