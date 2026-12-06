@@ -1,3 +1,5 @@
+// Runtime: 2 ms (Top 60.20%) | Memory: 44.70 MB (Top 13.04%)
+
 class Solution {
     List<String> s = new ArrayList<>();
     public void get(int n, int x, String p)
