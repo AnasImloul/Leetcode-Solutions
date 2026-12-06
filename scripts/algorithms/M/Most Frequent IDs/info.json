@@ -1,0 +1,11 @@
+{
+    "id": "3092",
+    "name": "Most Frequent IDs",
+    "url": "https://leetcode.com/problems/most-frequent-ids",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
