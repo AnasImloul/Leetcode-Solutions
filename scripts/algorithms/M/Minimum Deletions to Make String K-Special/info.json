@@ -1,0 +1,11 @@
+{
+    "id": "3085",
+    "name": "Minimum Deletions to Make String K-Special",
+    "url": "https://leetcode.com/problems/minimum-deletions-to-make-string-k-special",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
