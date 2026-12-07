@@ -1,0 +1,11 @@
+{
+    "id": "3098",
+    "name": "Find the Sum of Subsequence Powers",
+    "url": "https://leetcode.com/problems/find-the-sum-of-subsequence-powers",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
