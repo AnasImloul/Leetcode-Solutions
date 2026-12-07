@@ -1,0 +1,11 @@
+{
+    "id": "3100",
+    "name": "Water Bottles II",
+    "url": "https://leetcode.com/problems/water-bottles-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
