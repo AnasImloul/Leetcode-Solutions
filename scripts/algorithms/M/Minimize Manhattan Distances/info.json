@@ -1,0 +1,11 @@
+{
+    "id": "3102",
+    "name": "Minimize Manhattan Distances",
+    "url": "https://leetcode.com/problems/minimize-manhattan-distances",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
