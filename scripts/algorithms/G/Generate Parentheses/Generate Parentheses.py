@@ -1,3 +1,5 @@
+# Runtime: 1 ms (Top 52.63%) | Memory: 19.20 MB (Top 73.08%)
+
 class Solution:
     def generateParenthesis(self, n: int) -> list[str]:
 
