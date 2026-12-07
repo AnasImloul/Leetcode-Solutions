@@ -1,0 +1,11 @@
+{
+    "id": "3099",
+    "name": "Harshad Number",
+    "url": "https://leetcode.com/problems/harshad-number",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
