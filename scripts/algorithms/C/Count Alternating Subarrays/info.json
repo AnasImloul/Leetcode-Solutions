@@ -1,0 +1,11 @@
+{
+    "id": "3101",
+    "name": "Count Alternating Subarrays",
+    "url": "https://leetcode.com/problems/count-alternating-subarrays",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
