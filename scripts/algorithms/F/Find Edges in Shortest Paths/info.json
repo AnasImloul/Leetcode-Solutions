@@ -1,0 +1,11 @@
+{
+    "id": "3123",
+    "name": "Find Edges in Shortest Paths",
+    "url": "https://leetcode.com/problems/find-edges-in-shortest-paths",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
