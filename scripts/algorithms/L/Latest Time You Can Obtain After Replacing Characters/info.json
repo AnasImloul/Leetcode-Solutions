@@ -1,0 +1,11 @@
+{
+    "id": "3114",
+    "name": "Latest Time You Can Obtain After Replacing Characters",
+    "url": "https://leetcode.com/problems/latest-time-you-can-obtain-after-replacing-characters",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
