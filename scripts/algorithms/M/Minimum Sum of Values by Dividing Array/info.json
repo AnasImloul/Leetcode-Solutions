@@ -1,0 +1,11 @@
+{
+    "id": "3117",
+    "name": "Minimum Sum of Values by Dividing Array",
+    "url": "https://leetcode.com/problems/minimum-sum-of-values-by-dividing-array",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
