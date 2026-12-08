@@ -1,0 +1,11 @@
+{
+    "id": "3127",
+    "name": "Make a Square with the Same Color",
+    "url": "https://leetcode.com/problems/make-a-square-with-the-same-color",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
