@@ -1,0 +1,11 @@
+{
+    "id": "3128",
+    "name": "Right Triangles",
+    "url": "https://leetcode.com/problems/right-triangles",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
