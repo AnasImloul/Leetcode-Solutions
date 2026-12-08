@@ -1,0 +1,11 @@
+{
+    "id": "3122",
+    "name": "Minimum Number of Operations to Satisfy Conditions",
+    "url": "https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
