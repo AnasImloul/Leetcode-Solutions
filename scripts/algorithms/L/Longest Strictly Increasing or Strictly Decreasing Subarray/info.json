@@ -1,0 +1,11 @@
+{
+    "id": "3105",
+    "name": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+    "url": "https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
