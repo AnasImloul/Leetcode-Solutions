@@ -1,0 +1,11 @@
+{
+    "id": "3106",
+    "name": "Lexicographically Smallest String After Operations With Constraint",
+    "url": "https://leetcode.com/problems/lexicographically-smallest-string-after-operations-with-constraint",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
