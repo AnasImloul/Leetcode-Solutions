@@ -1,0 +1,11 @@
+{
+    "id": "3120",
+    "name": "Count the Number of Special Characters I",
+    "url": "https://leetcode.com/problems/count-the-number-of-special-characters-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
