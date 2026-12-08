@@ -1,0 +1,11 @@
+{
+    "id": "3116",
+    "name": "Kth Smallest Amount With Single Denomination Combination",
+    "url": "https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
