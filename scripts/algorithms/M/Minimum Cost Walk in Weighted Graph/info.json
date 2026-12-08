@@ -1,0 +1,11 @@
+{
+    "id": "3108",
+    "name": "Minimum Cost Walk in Weighted Graph",
+    "url": "https://leetcode.com/problems/minimum-cost-walk-in-weighted-graph",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
