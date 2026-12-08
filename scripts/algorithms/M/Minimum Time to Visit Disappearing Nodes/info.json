@@ -1,0 +1,11 @@
+{
+    "id": "3112",
+    "name": "Minimum Time to Visit Disappearing Nodes",
+    "url": "https://leetcode.com/problems/minimum-time-to-visit-disappearing-nodes",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
