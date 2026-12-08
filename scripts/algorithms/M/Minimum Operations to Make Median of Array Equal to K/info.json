@@ -1,0 +1,11 @@
+{
+    "id": "3107",
+    "name": "Minimum Operations to Make Median of Array Equal to K",
+    "url": "https://leetcode.com/problems/minimum-operations-to-make-median-of-array-equal-to-k",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
