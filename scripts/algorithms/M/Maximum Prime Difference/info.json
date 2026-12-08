@@ -1,0 +1,11 @@
+{
+    "id": "3115",
+    "name": "Maximum Prime Difference",
+    "url": "https://leetcode.com/problems/maximum-prime-difference",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
