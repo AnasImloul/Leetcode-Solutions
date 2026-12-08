@@ -1,0 +1,11 @@
+{
+    "id": "3111",
+    "name": "Minimum Rectangles to Cover Points",
+    "url": "https://leetcode.com/problems/minimum-rectangles-to-cover-points",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
