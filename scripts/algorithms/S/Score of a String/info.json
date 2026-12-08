@@ -1,0 +1,11 @@
+{
+    "id": "3110",
+    "name": "Score of a String",
+    "url": "https://leetcode.com/problems/score-of-a-string",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
