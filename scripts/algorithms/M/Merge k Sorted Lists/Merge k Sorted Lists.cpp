@@ -1,3 +1,5 @@
+// Runtime: 4 ms (Top 38.17%) | Memory: 19.10 MB (Top 11.45%)
+
 class Solution {
 public:
     struct compare
