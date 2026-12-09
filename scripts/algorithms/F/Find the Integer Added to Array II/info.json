@@ -1,0 +1,11 @@
+{
+    "id": "3132",
+    "name": "Find the Integer Added to Array II",
+    "url": "https://leetcode.com/problems/find-the-integer-added-to-array-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
