@@ -1,3 +1,5 @@
+# Runtime: 6 ms (Top 97.26%) | Memory: 22.90 MB (Top 65.86%)
+
 # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, val=0, next=None):
