@@ -1,0 +1,11 @@
+{
+    "id": "3129",
+    "name": "Find All Possible Stable Binary Arrays I",
+    "url": "https://leetcode.com/problems/find-all-possible-stable-binary-arrays-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
