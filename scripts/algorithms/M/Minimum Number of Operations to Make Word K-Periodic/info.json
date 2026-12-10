@@ -1,0 +1,11 @@
+{
+    "id": "3137",
+    "name": "Minimum Number of Operations to Make Word K-Periodic",
+    "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-word-k-periodic",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
