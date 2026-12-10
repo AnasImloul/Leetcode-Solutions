@@ -1,0 +1,11 @@
+{
+    "id": "3142",
+    "name": "Check if Grid Satisfies Conditions",
+    "url": "https://leetcode.com/problems/check-if-grid-satisfies-conditions",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
