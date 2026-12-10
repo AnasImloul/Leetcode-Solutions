@@ -1,0 +1,11 @@
+{
+    "id": "3138",
+    "name": "Minimum Length of Anagram Concatenation",
+    "url": "https://leetcode.com/problems/minimum-length-of-anagram-concatenation",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
