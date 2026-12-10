@@ -1,0 +1,11 @@
+{
+    "id": "3136",
+    "name": "Valid Word",
+    "url": "https://leetcode.com/problems/valid-word",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
