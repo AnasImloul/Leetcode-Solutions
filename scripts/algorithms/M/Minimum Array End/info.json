@@ -1,0 +1,11 @@
+{
+    "id": "3133",
+    "name": "Minimum Array End",
+    "url": "https://leetcode.com/problems/minimum-array-end",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
