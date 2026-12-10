@@ -1,0 +1,11 @@
+{
+    "id": "3139",
+    "name": "Minimum Cost to Equalize Array",
+    "url": "https://leetcode.com/problems/minimum-cost-to-equalize-array",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
