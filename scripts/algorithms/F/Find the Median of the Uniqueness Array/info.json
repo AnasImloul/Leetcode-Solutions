@@ -1,0 +1,11 @@
+{
+    "id": "3134",
+    "name": "Find the Median of the Uniqueness Array",
+    "url": "https://leetcode.com/problems/find-the-median-of-the-uniqueness-array",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
