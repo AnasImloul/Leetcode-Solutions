@@ -1,0 +1,11 @@
+{
+    "id": "3149",
+    "name": "Find the Minimum Cost Array Permutation",
+    "url": "https://leetcode.com/problems/find-the-minimum-cost-array-permutation",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
