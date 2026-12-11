@@ -1,0 +1,11 @@
+{
+    "id": "3148",
+    "name": "Maximum Difference Score in a Grid",
+    "url": "https://leetcode.com/problems/maximum-difference-score-in-a-grid",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
