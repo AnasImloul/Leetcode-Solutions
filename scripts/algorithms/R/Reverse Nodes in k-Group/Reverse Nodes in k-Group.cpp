@@ -1,3 +1,5 @@
+// Runtime: 0 ms (Top 100.00%) | Memory: 16.60 MB (Top 13.88%)
+
 class Solution {
     pair<ListNode* , ListNode*> get_rev_list(ListNode* root){
         ListNode *tail = root;
