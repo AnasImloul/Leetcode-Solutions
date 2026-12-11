@@ -1,0 +1,11 @@
+{
+    "id": "3144",
+    "name": "Minimum Substring Partition of Equal Character Frequency",
+    "url": "https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
