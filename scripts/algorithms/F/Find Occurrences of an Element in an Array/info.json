@@ -1,0 +1,11 @@
+{
+    "id": "3159",
+    "name": "Find Occurrences of an Element in an Array",
+    "url": "https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
