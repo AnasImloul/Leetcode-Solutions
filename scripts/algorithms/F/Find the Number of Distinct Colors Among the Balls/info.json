@@ -1,0 +1,11 @@
+{
+    "id": "3160",
+    "name": "Find the Number of Distinct Colors Among the Balls",
+    "url": "https://leetcode.com/problems/find-the-number-of-distinct-colors-among-the-balls",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
