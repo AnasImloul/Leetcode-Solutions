@@ -1,0 +1,11 @@
+{
+    "id": "3983",
+    "name": "Subsequence After One Replacement",
+    "url": "https://leetcode.com/problems/subsequence-after-one-replacement",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
