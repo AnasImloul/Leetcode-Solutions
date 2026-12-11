@@ -1,0 +1,11 @@
+{
+    "id": "3153",
+    "name": "Sum of Digit Differences of All Pairs",
+    "url": "https://leetcode.com/problems/sum-of-digit-differences-of-all-pairs",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
