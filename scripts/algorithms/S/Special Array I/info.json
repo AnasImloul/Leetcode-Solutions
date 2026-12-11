@@ -1,0 +1,11 @@
+{
+    "id": "3151",
+    "name": "Special Array I",
+    "url": "https://leetcode.com/problems/special-array-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
