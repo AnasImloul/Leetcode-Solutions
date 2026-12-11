@@ -1,0 +1,11 @@
+{
+    "id": "3145",
+    "name": "Find Products of Elements of Big Array",
+    "url": "https://leetcode.com/problems/find-products-of-elements-of-big-array",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
