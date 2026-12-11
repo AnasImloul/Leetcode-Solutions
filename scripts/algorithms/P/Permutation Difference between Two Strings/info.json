@@ -1,0 +1,11 @@
+{
+    "id": "3146",
+    "name": "Permutation Difference between Two Strings",
+    "url": "https://leetcode.com/problems/permutation-difference-between-two-strings",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
