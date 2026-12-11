@@ -1,0 +1,11 @@
+{
+    "id": "3143",
+    "name": "Maximum Points Inside the Square",
+    "url": "https://leetcode.com/problems/maximum-points-inside-the-square",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
