@@ -1,0 +1,11 @@
+{
+    "id": "3154",
+    "name": "Find Number of Ways to Reach the K-th Stair",
+    "url": "https://leetcode.com/problems/find-number-of-ways-to-reach-the-k-th-stair",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
