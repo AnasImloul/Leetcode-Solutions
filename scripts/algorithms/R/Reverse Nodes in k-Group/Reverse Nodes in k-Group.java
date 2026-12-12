@@ -1,3 +1,5 @@
+// Runtime: 1 ms (Top 42.19%) | Memory: 45.90 MB (Top 53.89%)
+
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
         int numOfNodes = count(head);
