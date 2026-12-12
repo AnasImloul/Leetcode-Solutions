@@ -1,0 +1,11 @@
+{
+    "id": "3178",
+    "name": "Find the Child Who Has the Ball After K Seconds",
+    "url": "https://leetcode.com/problems/find-the-child-who-has-the-ball-after-k-seconds",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
