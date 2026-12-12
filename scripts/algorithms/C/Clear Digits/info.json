@@ -1,0 +1,11 @@
+{
+    "id": "3174",
+    "name": "Clear Digits",
+    "url": "https://leetcode.com/problems/clear-digits",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
