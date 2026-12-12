@@ -1,0 +1,11 @@
+{
+    "id": "3732",
+    "name": "Maximum Product of Three Elements After One Replacement",
+    "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
