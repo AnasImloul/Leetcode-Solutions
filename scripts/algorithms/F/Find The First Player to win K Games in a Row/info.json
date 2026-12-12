@@ -1,0 +1,11 @@
+{
+    "id": "3175",
+    "name": "Find The First Player to win K Games in a Row",
+    "url": "https://leetcode.com/problems/find-the-first-player-to-win-k-games-in-a-row",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
