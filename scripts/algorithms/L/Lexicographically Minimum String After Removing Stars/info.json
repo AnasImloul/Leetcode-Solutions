@@ -1,0 +1,11 @@
+{
+    "id": "3170",
+    "name": "Lexicographically Minimum String After Removing Stars",
+    "url": "https://leetcode.com/problems/lexicographically-minimum-string-after-removing-stars",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
