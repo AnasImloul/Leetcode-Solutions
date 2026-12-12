@@ -1,0 +1,11 @@
+{
+    "id": "3176",
+    "name": "Find the Maximum Length of a Good Subsequence I",
+    "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
