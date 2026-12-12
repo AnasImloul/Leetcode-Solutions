@@ -1,0 +1,11 @@
+{
+    "id": "3169",
+    "name": "Count Days Without Meetings",
+    "url": "https://leetcode.com/problems/count-days-without-meetings",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
