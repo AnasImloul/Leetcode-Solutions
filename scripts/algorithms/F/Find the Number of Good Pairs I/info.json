@@ -1,0 +1,11 @@
+{
+    "id": "3162",
+    "name": "Find the Number of Good Pairs I",
+    "url": "https://leetcode.com/problems/find-the-number-of-good-pairs-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
