@@ -1,0 +1,11 @@
+{
+    "id": "3161",
+    "name": "Block Placement Queries",
+    "url": "https://leetcode.com/problems/block-placement-queries",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
