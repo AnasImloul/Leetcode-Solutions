@@ -1,0 +1,11 @@
+{
+    "id": "3163",
+    "name": "String Compression III",
+    "url": "https://leetcode.com/problems/string-compression-iii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
