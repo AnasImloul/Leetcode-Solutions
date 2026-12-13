@@ -1,0 +1,11 @@
+{
+    "id": "3196",
+    "name": "Maximize Total Cost of Alternating Subarrays",
+    "url": "https://leetcode.com/problems/maximize-total-cost-of-alternating-subarrays",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
