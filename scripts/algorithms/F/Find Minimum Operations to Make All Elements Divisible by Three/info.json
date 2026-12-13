@@ -1,0 +1,11 @@
+{
+    "id": "3190",
+    "name": "Find Minimum Operations to Make All Elements Divisible by Three",
+    "url": "https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
