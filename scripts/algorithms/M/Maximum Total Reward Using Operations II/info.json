@@ -1,0 +1,11 @@
+{
+    "id": "3181",
+    "name": "Maximum Total Reward Using Operations II",
+    "url": "https://leetcode.com/problems/maximum-total-reward-using-operations-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
