@@ -1,0 +1,11 @@
+{
+    "id": "3192",
+    "name": "Minimum Operations to Make Binary Array Elements Equal to One II",
+    "url": "https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
