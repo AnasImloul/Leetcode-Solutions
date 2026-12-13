@@ -1,0 +1,11 @@
+{
+    "id": "3186",
+    "name": "Maximum Total Damage With Spell Casting",
+    "url": "https://leetcode.com/problems/maximum-total-damage-with-spell-casting",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
