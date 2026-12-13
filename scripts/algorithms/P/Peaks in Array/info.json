@@ -1,0 +1,11 @@
+{
+    "id": "3187",
+    "name": "Peaks in Array",
+    "url": "https://leetcode.com/problems/peaks-in-array",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
