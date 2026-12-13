@@ -1,0 +1,11 @@
+{
+    "id": "3194",
+    "name": "Minimum Average of Smallest and Largest Elements",
+    "url": "https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
