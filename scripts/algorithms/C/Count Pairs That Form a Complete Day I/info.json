@@ -1,0 +1,11 @@
+{
+    "id": "3184",
+    "name": "Count Pairs That Form a Complete Day I",
+    "url": "https://leetcode.com/problems/count-pairs-that-form-a-complete-day-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
