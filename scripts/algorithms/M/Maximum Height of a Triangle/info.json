@@ -1,0 +1,11 @@
+{
+    "id": "3200",
+    "name": "Maximum Height of a Triangle",
+    "url": "https://leetcode.com/problems/maximum-height-of-a-triangle",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
