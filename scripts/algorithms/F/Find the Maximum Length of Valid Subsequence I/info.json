@@ -1,0 +1,11 @@
+{
+    "id": "3201",
+    "name": "Find the Maximum Length of Valid Subsequence I",
+    "url": "https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
