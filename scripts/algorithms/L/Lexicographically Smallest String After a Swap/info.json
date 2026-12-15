@@ -1,0 +1,11 @@
+{
+    "id": "3216",
+    "name": "Lexicographically Smallest String After a Swap",
+    "url": "https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
