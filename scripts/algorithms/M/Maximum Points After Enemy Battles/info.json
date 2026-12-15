@@ -1,0 +1,11 @@
+{
+    "id": "3207",
+    "name": "Maximum Points After Enemy Battles",
+    "url": "https://leetcode.com/problems/maximum-points-after-enemy-battles",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
