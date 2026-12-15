@@ -1,0 +1,11 @@
+{
+    "id": "3219",
+    "name": "Minimum Cost for Cutting Cake II",
+    "url": "https://leetcode.com/problems/minimum-cost-for-cutting-cake-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
