@@ -1,0 +1,11 @@
+{
+    "id": "3211",
+    "name": "Generate Binary Strings Without Adjacent Zeros",
+    "url": "https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
