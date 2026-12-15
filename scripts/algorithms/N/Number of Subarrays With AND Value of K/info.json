@@ -1,0 +1,11 @@
+{
+    "id": "3209",
+    "name": "Number of Subarrays With AND Value of K",
+    "url": "https://leetcode.com/problems/number-of-subarrays-with-and-value-of-k",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
