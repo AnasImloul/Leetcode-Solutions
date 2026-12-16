@@ -1,0 +1,11 @@
+{
+    "id": "3233",
+    "name": "Find the Count of Numbers Which Are Not Special",
+    "url": "https://leetcode.com/problems/find-the-count-of-numbers-which-are-not-special",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
