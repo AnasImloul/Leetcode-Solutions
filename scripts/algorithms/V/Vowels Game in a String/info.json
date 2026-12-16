@@ -1,0 +1,11 @@
+{
+    "id": "3227",
+    "name": "Vowels Game in a String",
+    "url": "https://leetcode.com/problems/vowels-game-in-a-string",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
