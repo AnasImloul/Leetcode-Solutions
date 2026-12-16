@@ -1,0 +1,11 @@
+{
+    "id": "3241",
+    "name": "Time Taken to Mark All Nodes",
+    "url": "https://leetcode.com/problems/time-taken-to-mark-all-nodes",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
