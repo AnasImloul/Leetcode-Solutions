@@ -1,0 +1,11 @@
+{
+    "id": "3226",
+    "name": "Number of Bit Changes to Make Two Integers Equal",
+    "url": "https://leetcode.com/problems/number-of-bit-changes-to-make-two-integers-equal",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
