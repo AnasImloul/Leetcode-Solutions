@@ -1,0 +1,11 @@
+{
+    "id": "3224",
+    "name": "Minimum Array Changes to Make Differences Equal",
+    "url": "https://leetcode.com/problems/minimum-array-changes-to-make-differences-equal",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
