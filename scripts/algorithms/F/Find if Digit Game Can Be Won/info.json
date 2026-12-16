@@ -1,0 +1,11 @@
+{
+    "id": "3232",
+    "name": "Find if Digit Game Can Be Won",
+    "url": "https://leetcode.com/problems/find-if-digit-game-can-be-won",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
