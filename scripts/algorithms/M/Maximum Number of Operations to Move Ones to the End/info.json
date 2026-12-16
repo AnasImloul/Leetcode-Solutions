@@ -1,0 +1,11 @@
+{
+    "id": "3228",
+    "name": "Maximum Number of Operations to Move Ones to the End",
+    "url": "https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
