@@ -1,0 +1,11 @@
+{
+    "id": "3240",
+    "name": "Minimum Number of Flips to Make Binary Grid Palindromic II",
+    "url": "https://leetcode.com/problems/minimum-number-of-flips-to-make-binary-grid-palindromic-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
