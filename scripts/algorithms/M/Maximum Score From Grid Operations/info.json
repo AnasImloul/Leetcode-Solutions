@@ -1,0 +1,11 @@
+{
+    "id": "3225",
+    "name": "Maximum Score From Grid Operations",
+    "url": "https://leetcode.com/problems/maximum-score-from-grid-operations",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
