@@ -1,0 +1,11 @@
+{
+    "id": "3223",
+    "name": "Minimum Length of String After Operations",
+    "url": "https://leetcode.com/problems/minimum-length-of-string-after-operations",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
