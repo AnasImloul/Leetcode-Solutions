@@ -1,3 +1,5 @@
+# Runtime: 2 ms (Top 50.80%) | Memory: 20.30 MB (Top 61.13%)
+
 class Solution:
     def removeDuplicates(self, nums: List[int]) -> int:
         i = 1
