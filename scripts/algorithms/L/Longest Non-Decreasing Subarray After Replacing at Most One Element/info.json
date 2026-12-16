@@ -1,0 +1,11 @@
+{
+    "id": "3738",
+    "name": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
