@@ -1,0 +1,11 @@
+{
+    "id": "3256",
+    "name": "Maximum Value Sum by Placing Three Rooks I",
+    "url": "https://leetcode.com/problems/maximum-value-sum-by-placing-three-rooks-i",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
