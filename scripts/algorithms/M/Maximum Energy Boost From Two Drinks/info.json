@@ -1,0 +1,11 @@
+{
+    "id": "3259",
+    "name": "Maximum Energy Boost From Two Drinks",
+    "url": "https://leetcode.com/problems/maximum-energy-boost-from-two-drinks",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
