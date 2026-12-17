@@ -1,0 +1,11 @@
+{
+    "id": "3244",
+    "name": "Shortest Distance After Road Addition Queries II",
+    "url": "https://leetcode.com/problems/shortest-distance-after-road-addition-queries-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
