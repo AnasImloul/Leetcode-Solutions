@@ -1,0 +1,11 @@
+{
+    "id": "3260",
+    "name": "Find the Largest Palindrome Divisible by K",
+    "url": "https://leetcode.com/problems/find-the-largest-palindrome-divisible-by-k",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
