@@ -1,0 +1,11 @@
+{
+    "id": "3250",
+    "name": "Find the Count of Monotonic Pairs I",
+    "url": "https://leetcode.com/problems/find-the-count-of-monotonic-pairs-i",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
