@@ -1,0 +1,11 @@
+{
+    "id": "3255",
+    "name": "Find the Power of K-Size Subarrays II",
+    "url": "https://leetcode.com/problems/find-the-power-of-k-size-subarrays-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
