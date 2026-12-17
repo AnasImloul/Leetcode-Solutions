@@ -1,0 +1,11 @@
+{
+    "id": "3248",
+    "name": "Snake in Matrix",
+    "url": "https://leetcode.com/problems/snake-in-matrix",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
