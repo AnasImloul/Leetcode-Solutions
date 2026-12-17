@@ -1,0 +1,11 @@
+{
+    "id": "3245",
+    "name": "Alternating Groups III",
+    "url": "https://leetcode.com/problems/alternating-groups-iii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
