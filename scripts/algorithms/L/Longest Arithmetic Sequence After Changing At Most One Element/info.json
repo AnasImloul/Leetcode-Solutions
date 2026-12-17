@@ -1,0 +1,11 @@
+{
+    "id": "3872",
+    "name": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
