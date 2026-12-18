@@ -1,0 +1,11 @@
+{
+    "id": "3270",
+    "name": "Find the Key of the Numbers",
+    "url": "https://leetcode.com/problems/find-the-key-of-the-numbers",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
