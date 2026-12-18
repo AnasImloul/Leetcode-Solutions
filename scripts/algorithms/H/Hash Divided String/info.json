@@ -1,0 +1,11 @@
+{
+    "id": "3271",
+    "name": "Hash Divided String",
+    "url": "https://leetcode.com/problems/hash-divided-string",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
