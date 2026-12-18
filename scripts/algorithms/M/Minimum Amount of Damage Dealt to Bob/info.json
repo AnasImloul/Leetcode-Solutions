@@ -1,0 +1,11 @@
+{
+    "id": "3273",
+    "name": "Minimum Amount of Damage Dealt to Bob",
+    "url": "https://leetcode.com/problems/minimum-amount-of-damage-dealt-to-bob",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
