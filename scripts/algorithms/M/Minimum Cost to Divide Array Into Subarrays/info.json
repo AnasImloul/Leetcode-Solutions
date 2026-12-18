@@ -1,0 +1,11 @@
+{
+    "id": "3500",
+    "name": "Minimum Cost to Divide Array Into Subarrays",
+    "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
