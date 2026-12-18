@@ -1,0 +1,11 @@
+{
+    "id": "3265",
+    "name": "Count Almost Equal Pairs I",
+    "url": "https://leetcode.com/problems/count-almost-equal-pairs-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
