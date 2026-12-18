@@ -1,0 +1,11 @@
+{
+    "id": "3272",
+    "name": "Find the Count of Good Integers",
+    "url": "https://leetcode.com/problems/find-the-count-of-good-integers",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
