@@ -1,0 +1,11 @@
+{
+    "id": "3264",
+    "name": "Final Array State After K Multiplication Operations I",
+    "url": "https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
