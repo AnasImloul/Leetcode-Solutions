@@ -1,0 +1,11 @@
+{
+    "id": "3276",
+    "name": "Select Cells in Grid With Maximum Score",
+    "url": "https://leetcode.com/problems/select-cells-in-grid-with-maximum-score",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
