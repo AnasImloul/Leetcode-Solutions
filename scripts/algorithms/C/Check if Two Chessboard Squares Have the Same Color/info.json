@@ -1,0 +1,11 @@
+{
+    "id": "3274",
+    "name": "Check if Two Chessboard Squares Have the Same Color",
+    "url": "https://leetcode.com/problems/check-if-two-chessboard-squares-have-the-same-color",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
