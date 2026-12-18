@@ -1,0 +1,11 @@
+{
+    "id": "3261",
+    "name": "Count Substrings That Satisfy K-Constraint II",
+    "url": "https://leetcode.com/problems/count-substrings-that-satisfy-k-constraint-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
