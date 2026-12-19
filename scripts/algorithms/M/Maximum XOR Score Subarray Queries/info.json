@@ -1,0 +1,11 @@
+{
+    "id": "3277",
+    "name": "Maximum XOR Score Subarray Queries",
+    "url": "https://leetcode.com/problems/maximum-xor-score-subarray-queries",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
