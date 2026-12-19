@@ -1,3 +1,5 @@
+// Runtime: 1 ms (Top 63.20%) | Memory: 42.60 MB (Top 50.16%)
+
 class Solution {
     public int strStr(String haystack, String needle) {
         
