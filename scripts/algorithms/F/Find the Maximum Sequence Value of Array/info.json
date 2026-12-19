@@ -1,0 +1,11 @@
+{
+    "id": "3287",
+    "name": "Find the Maximum Sequence Value of Array",
+    "url": "https://leetcode.com/problems/find-the-maximum-sequence-value-of-array",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
