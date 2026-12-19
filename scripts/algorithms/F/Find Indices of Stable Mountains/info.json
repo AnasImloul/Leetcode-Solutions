@@ -1,0 +1,11 @@
+{
+    "id": "3285",
+    "name": "Find Indices of Stable Mountains",
+    "url": "https://leetcode.com/problems/find-indices-of-stable-mountains",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
