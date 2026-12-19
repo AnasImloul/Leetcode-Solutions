@@ -1,0 +1,11 @@
+{
+    "id": "3282",
+    "name": "Reach End of Array With Max Score",
+    "url": "https://leetcode.com/problems/reach-end-of-array-with-max-score",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
