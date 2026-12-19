@@ -1,0 +1,11 @@
+{
+    "id": "3281",
+    "name": "Maximize Score of Numbers in Ranges",
+    "url": "https://leetcode.com/problems/maximize-score-of-numbers-in-ranges",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
