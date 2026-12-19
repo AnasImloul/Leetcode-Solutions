@@ -1,0 +1,11 @@
+{
+    "id": "3286",
+    "name": "Find a Safe Walk Through a Grid",
+    "url": "https://leetcode.com/problems/find-a-safe-walk-through-a-grid",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
