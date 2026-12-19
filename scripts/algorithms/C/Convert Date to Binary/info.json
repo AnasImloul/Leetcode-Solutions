@@ -1,0 +1,11 @@
+{
+    "id": "3280",
+    "name": "Convert Date to Binary",
+    "url": "https://leetcode.com/problems/convert-date-to-binary",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
