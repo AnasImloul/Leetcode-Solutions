@@ -1,0 +1,11 @@
+{
+    "id": "3295",
+    "name": "Report Spam Message",
+    "url": "https://leetcode.com/problems/report-spam-message",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
