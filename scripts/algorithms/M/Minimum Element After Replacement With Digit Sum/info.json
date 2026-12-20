@@ -1,0 +1,11 @@
+{
+    "id": "3300",
+    "name": "Minimum Element After Replacement With Digit Sum",
+    "url": "https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
