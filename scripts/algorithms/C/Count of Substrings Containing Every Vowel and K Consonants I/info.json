@@ -1,0 +1,11 @@
+{
+    "id": "3305",
+    "name": "Count of Substrings Containing Every Vowel and K Consonants I",
+    "url": "https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
