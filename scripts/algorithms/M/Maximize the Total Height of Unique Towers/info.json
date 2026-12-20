@@ -1,0 +1,11 @@
+{
+    "id": "3301",
+    "name": "Maximize the Total Height of Unique Towers",
+    "url": "https://leetcode.com/problems/maximize-the-total-height-of-unique-towers",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
