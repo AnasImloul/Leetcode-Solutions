@@ -1,3 +1,5 @@
+# Runtime: 1 ms (Top 32.95%) | Memory: 19.10 MB (Top 53.87%)
+
 class Solution(object):
     def strStr(self, haystack, needle):
         if needle == '':
