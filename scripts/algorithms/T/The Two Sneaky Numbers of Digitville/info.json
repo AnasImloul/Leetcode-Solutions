@@ -1,0 +1,11 @@
+{
+    "id": "3289",
+    "name": "The Two Sneaky Numbers of Digitville",
+    "url": "https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
