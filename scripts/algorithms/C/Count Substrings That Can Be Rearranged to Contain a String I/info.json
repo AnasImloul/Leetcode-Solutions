@@ -1,0 +1,11 @@
+{
+    "id": "3297",
+    "name": "Count Substrings That Can Be Rearranged to Contain a String I",
+    "url": "https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
