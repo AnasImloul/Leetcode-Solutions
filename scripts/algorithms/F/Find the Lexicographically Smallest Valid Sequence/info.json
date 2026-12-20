@@ -1,0 +1,11 @@
+{
+    "id": "3302",
+    "name": "Find the Lexicographically Smallest Valid Sequence",
+    "url": "https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
