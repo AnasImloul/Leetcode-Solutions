@@ -1,0 +1,11 @@
+{
+    "id": "3303",
+    "name": "Find the Occurrence of First Almost Equal Substring",
+    "url": "https://leetcode.com/problems/find-the-occurrence-of-first-almost-equal-substring",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
