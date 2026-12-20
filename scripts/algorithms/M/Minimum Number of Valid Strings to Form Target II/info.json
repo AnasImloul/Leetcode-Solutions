@@ -1,0 +1,11 @@
+{
+    "id": "3292",
+    "name": "Minimum Number of Valid Strings to Form Target II",
+    "url": "https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
