@@ -1,0 +1,11 @@
+{
+    "id": "3296",
+    "name": "Minimum Number of Seconds to Make Mountain Height Zero",
+    "url": "https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
