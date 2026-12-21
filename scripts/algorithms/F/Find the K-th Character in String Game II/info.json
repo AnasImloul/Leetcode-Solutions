@@ -1,0 +1,11 @@
+{
+    "id": "3307",
+    "name": "Find the K-th Character in String Game II",
+    "url": "https://leetcode.com/problems/find-the-k-th-character-in-string-game-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
