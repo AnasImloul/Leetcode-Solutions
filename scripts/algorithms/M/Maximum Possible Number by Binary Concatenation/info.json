@@ -1,0 +1,11 @@
+{
+    "id": "3309",
+    "name": "Maximum Possible Number by Binary Concatenation",
+    "url": "https://leetcode.com/problems/maximum-possible-number-by-binary-concatenation",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
