@@ -1,0 +1,11 @@
+{
+    "id": "3315",
+    "name": "Construct the Minimum Bitwise Array II",
+    "url": "https://leetcode.com/problems/construct-the-minimum-bitwise-array-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
