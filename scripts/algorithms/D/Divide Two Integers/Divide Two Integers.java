@@ -1,3 +1,5 @@
+// Runtime: 1 ms (Top 100.00%) | Memory: 42.30 MB (Top 30.53%)
+
 class Solution {
     public int divide(int dividend, int divisor) {
         if(dividend == 1<<31 && divisor == -1){
