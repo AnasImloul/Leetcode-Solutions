@@ -1,0 +1,11 @@
+{
+    "id": "3311",
+    "name": "Construct 2D Grid Matching Graph Layout",
+    "url": "https://leetcode.com/problems/construct-2d-grid-matching-graph-layout",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
