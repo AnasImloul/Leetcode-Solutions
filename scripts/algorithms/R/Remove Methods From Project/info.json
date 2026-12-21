@@ -1,0 +1,11 @@
+{
+    "id": "3310",
+    "name": "Remove Methods From Project",
+    "url": "https://leetcode.com/problems/remove-methods-from-project",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
