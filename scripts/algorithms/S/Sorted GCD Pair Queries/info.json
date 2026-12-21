@@ -1,0 +1,11 @@
+{
+    "id": "3312",
+    "name": "Sorted GCD Pair Queries",
+    "url": "https://leetcode.com/problems/sorted-gcd-pair-queries",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
