@@ -1,0 +1,11 @@
+{
+    "id": "3327",
+    "name": "Check if DFS Strings Are Palindromes",
+    "url": "https://leetcode.com/problems/check-if-dfs-strings-are-palindromes",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
