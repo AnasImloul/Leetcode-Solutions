@@ -1,0 +1,11 @@
+{
+    "id": "3326",
+    "name": "Minimum Division Operations to Make Array Non Decreasing",
+    "url": "https://leetcode.com/problems/minimum-division-operations-to-make-array-non-decreasing",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
