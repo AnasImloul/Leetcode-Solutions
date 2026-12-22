@@ -1,0 +1,11 @@
+{
+    "id": "3334",
+    "name": "Find the Maximum Factor Score of Array",
+    "url": "https://leetcode.com/problems/find-the-maximum-factor-score-of-array",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
