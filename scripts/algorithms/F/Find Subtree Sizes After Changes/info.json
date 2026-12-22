@@ -1,0 +1,11 @@
+{
+    "id": "3331",
+    "name": "Find Subtree Sizes After Changes",
+    "url": "https://leetcode.com/problems/find-subtree-sizes-after-changes",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
