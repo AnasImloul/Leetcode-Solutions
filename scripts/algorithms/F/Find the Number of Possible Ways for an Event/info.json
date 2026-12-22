@@ -1,0 +1,11 @@
+{
+    "id": "3317",
+    "name": "Find the Number of Possible Ways for an Event",
+    "url": "https://leetcode.com/problems/find-the-number-of-possible-ways-for-an-event",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
