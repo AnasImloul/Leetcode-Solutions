@@ -1,0 +1,11 @@
+{
+    "id": "3332",
+    "name": "Maximum Points Tourist Can Earn",
+    "url": "https://leetcode.com/problems/maximum-points-tourist-can-earn",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
