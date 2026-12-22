@@ -1,3 +1,5 @@
+# Runtime: 2 ms (Top 29.86%) | Memory: 19.20 MB (Top 61.00%)
+
 class Solution:
     def divide(self, dividend: int, divisor: int) -> int:
         # Solution 1 - bitwise operator <<   
@@ -41,4 +43,4 @@ class Solution:
         if not positive:
             return max(-2147483648, -quotient)
         else:
-            return min(quotient, 2147483647)    
+            return min(quotient, 2147483647)
