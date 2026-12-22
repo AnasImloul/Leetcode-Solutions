@@ -1,0 +1,11 @@
+{
+    "id": "3325",
+    "name": "Count Substrings With K-Frequency Characters I",
+    "url": "https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
