@@ -1,0 +1,11 @@
+{
+    "id": "3324",
+    "name": "Find the Sequence of Strings Appeared on the Screen",
+    "url": "https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
