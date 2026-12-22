@@ -1,0 +1,11 @@
+{
+    "id": "3336",
+    "name": "Find the Number of Subsequences With Equal GCD",
+    "url": "https://leetcode.com/problems/find-the-number-of-subsequences-with-equal-gcd",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
