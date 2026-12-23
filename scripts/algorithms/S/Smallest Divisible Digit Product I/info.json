@@ -1,0 +1,11 @@
+{
+    "id": "3345",
+    "name": "Smallest Divisible Digit Product I",
+    "url": "https://leetcode.com/problems/smallest-divisible-digit-product-i",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
