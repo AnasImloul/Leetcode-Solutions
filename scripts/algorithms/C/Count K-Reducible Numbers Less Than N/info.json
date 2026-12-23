@@ -1,0 +1,11 @@
+{
+    "id": "3352",
+    "name": "Count K-Reducible Numbers Less Than N",
+    "url": "https://leetcode.com/problems/count-k-reducible-numbers-less-than-n",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
