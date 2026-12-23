@@ -1,0 +1,11 @@
+{
+    "id": "3342",
+    "name": "Find Minimum Time to Reach Last Room II",
+    "url": "https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
