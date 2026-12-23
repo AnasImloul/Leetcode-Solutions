@@ -1,0 +1,11 @@
+{
+    "id": "3343",
+    "name": "Count Number of Balanced Permutations",
+    "url": "https://leetcode.com/problems/count-number-of-balanced-permutations",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
