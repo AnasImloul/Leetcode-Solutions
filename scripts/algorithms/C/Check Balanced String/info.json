@@ -1,0 +1,11 @@
+{
+    "id": "3340",
+    "name": "Check Balanced String",
+    "url": "https://leetcode.com/problems/check-balanced-string",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
