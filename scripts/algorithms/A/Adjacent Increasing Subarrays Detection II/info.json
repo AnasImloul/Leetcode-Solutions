@@ -1,0 +1,11 @@
+{
+    "id": "3350",
+    "name": "Adjacent Increasing Subarrays Detection II",
+    "url": "https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
