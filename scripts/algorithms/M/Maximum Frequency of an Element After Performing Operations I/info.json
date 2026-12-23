@@ -1,0 +1,11 @@
+{
+    "id": "3346",
+    "name": "Maximum Frequency of an Element After Performing Operations I",
+    "url": "https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
