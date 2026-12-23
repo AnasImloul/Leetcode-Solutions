@@ -1,0 +1,11 @@
+{
+    "id": "3337",
+    "name": "Total Characters in String After Transformations II",
+    "url": "https://leetcode.com/problems/total-characters-in-string-after-transformations-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
