@@ -1,0 +1,11 @@
+{
+    "id": "3357",
+    "name": "Minimize the Maximum Adjacent Element Difference",
+    "url": "https://leetcode.com/problems/minimize-the-maximum-adjacent-element-difference",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
