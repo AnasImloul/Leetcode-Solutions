@@ -1,0 +1,11 @@
+{
+    "id": "3354",
+    "name": "Make Array Elements Equal to Zero",
+    "url": "https://leetcode.com/problems/make-array-elements-equal-to-zero",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
