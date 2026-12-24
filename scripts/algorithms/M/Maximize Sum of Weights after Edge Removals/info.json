@@ -1,0 +1,11 @@
+{
+    "id": "3367",
+    "name": "Maximize Sum of Weights after Edge Removals",
+    "url": "https://leetcode.com/problems/maximize-sum-of-weights-after-edge-removals",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
