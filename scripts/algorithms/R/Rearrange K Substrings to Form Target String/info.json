@@ -1,0 +1,11 @@
+{
+    "id": "3365",
+    "name": "Rearrange K Substrings to Form Target String",
+    "url": "https://leetcode.com/problems/rearrange-k-substrings-to-form-target-string",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
