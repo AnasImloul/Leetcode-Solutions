@@ -1,0 +1,11 @@
+{
+    "id": "3364",
+    "name": "Minimum Positive Sum Subarray ",
+    "url": "https://leetcode.com/problems/minimum-positive-sum-subarray",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
