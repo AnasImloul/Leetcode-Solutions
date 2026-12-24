@@ -1,0 +1,11 @@
+{
+    "id": "3363",
+    "name": "Find the Maximum Number of Fruits Collected",
+    "url": "https://leetcode.com/problems/find-the-maximum-number-of-fruits-collected",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
