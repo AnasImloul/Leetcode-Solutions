@@ -1,0 +1,11 @@
+{
+    "id": "3360",
+    "name": "Stone Removal Game",
+    "url": "https://leetcode.com/problems/stone-removal-game",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
