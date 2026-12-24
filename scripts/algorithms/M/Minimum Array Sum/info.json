@@ -1,0 +1,11 @@
+{
+    "id": "3366",
+    "name": "Minimum Array Sum",
+    "url": "https://leetcode.com/problems/minimum-array-sum",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
