@@ -1,0 +1,11 @@
+{
+    "id": "3361",
+    "name": "Shift Distance Between Two Strings",
+    "url": "https://leetcode.com/problems/shift-distance-between-two-strings",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
