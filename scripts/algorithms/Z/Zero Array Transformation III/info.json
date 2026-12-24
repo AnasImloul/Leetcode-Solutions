@@ -1,0 +1,11 @@
+{
+    "id": "3362",
+    "name": "Zero Array Transformation III",
+    "url": "https://leetcode.com/problems/zero-array-transformation-iii",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
