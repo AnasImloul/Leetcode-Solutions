@@ -1,3 +1,5 @@
+// Runtime: 0 ms (Top 100.00%) | Memory: 43.40 MB (Top 42.27%)
+
 class Solution {
     public int search(int[] nums, int target) {
         int pivot = findPivot(nums);
