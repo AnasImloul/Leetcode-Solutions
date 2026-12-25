@@ -1,0 +1,11 @@
+{
+    "id": "3371",
+    "name": "Identify the Largest Outlier in an Array",
+    "url": "https://leetcode.com/problems/identify-the-largest-outlier-in-an-array",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
