@@ -1,0 +1,11 @@
+{
+    "id": "3377",
+    "name": "Digit Operations to Make Two Integers Equal",
+    "url": "https://leetcode.com/problems/digit-operations-to-make-two-integers-equal",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
