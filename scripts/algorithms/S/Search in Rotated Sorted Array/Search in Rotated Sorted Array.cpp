@@ -1,3 +1,5 @@
+// Runtime: 1 ms (Top 8.04%) | Memory: 15.10 MB (Top 43.28%)
+
 class Solution 
 {
 public:
