@@ -1,0 +1,11 @@
+{
+    "id": "3382",
+    "name": "Maximum Area Rectangle With Point Constraints II",
+    "url": "https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-ii",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
