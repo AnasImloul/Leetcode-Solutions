@@ -1,0 +1,11 @@
+{
+    "id": "3381",
+    "name": "Maximum Subarray Sum With Length Divisible by K",
+    "url": "https://leetcode.com/problems/maximum-subarray-sum-with-length-divisible-by-k",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
