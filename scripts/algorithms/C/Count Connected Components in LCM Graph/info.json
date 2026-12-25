@@ -1,0 +1,11 @@
+{
+    "id": "3378",
+    "name": "Count Connected Components in LCM Graph",
+    "url": "https://leetcode.com/problems/count-connected-components-in-lcm-graph",
+    "difficulty": "hard",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
