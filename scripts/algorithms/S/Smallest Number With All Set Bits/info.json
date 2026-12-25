@@ -1,0 +1,11 @@
+{
+    "id": "3370",
+    "name": "Smallest Number With All Set Bits",
+    "url": "https://leetcode.com/problems/smallest-number-with-all-set-bits",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
