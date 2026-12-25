@@ -1,0 +1,11 @@
+{
+    "id": "3376",
+    "name": "Minimum Time to Break Locks I",
+    "url": "https://leetcode.com/problems/minimum-time-to-break-locks-i",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
