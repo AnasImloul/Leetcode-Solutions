@@ -1,3 +1,5 @@
+# Runtime: 0 ms (Top 100.00%) | Memory: 19.20 MB (Top 27.61%)
+
 class Solution:
     def nextPermutation(self, nums) -> None:
         firstDecreasingElement = -1
