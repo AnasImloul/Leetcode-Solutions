@@ -1,0 +1,11 @@
+{
+    "id": "3375",
+    "name": "Minimum Operations to Make Array Values Equal to K",
+    "url": "https://leetcode.com/problems/minimum-operations-to-make-array-values-equal-to-k",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
