@@ -1,0 +1,11 @@
+{
+    "id": "3396",
+    "name": "Minimum Number of Operations to Make Elements in Array Distinct",
+    "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-elements-in-array-distinct",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
