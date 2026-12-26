@@ -1,0 +1,11 @@
+{
+    "id": "3387",
+    "name": "Maximize Amount After Two Days of Conversions",
+    "url": "https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
