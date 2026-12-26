@@ -1,0 +1,11 @@
+{
+    "id": "3386",
+    "name": "Button with Longest Push Time",
+    "url": "https://leetcode.com/problems/button-with-longest-push-time",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
