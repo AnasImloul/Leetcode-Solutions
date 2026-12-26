@@ -1,0 +1,11 @@
+{
+    "id": "3397",
+    "name": "Maximum Number of Distinct Elements After Operations",
+    "url": "https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
