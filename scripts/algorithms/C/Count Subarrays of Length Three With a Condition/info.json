@@ -1,0 +1,11 @@
+{
+    "id": "3392",
+    "name": "Count Subarrays of Length Three With a Condition",
+    "url": "https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
