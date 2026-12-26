@@ -1,0 +1,11 @@
+{
+    "id": "3842",
+    "name": "Toggle Light Bulbs",
+    "url": "https://leetcode.com/problems/toggle-light-bulbs",
+    "difficulty": "easy",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
