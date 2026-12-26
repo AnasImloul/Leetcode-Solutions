@@ -1,0 +1,11 @@
+{
+    "id": "3393",
+    "name": "Count Paths With the Given XOR Value",
+    "url": "https://leetcode.com/problems/count-paths-with-the-given-xor-value",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
