@@ -1,0 +1,11 @@
+{
+    "id": "3394",
+    "name": "Check if Grid can be Cut into Sections",
+    "url": "https://leetcode.com/problems/check-if-grid-can-be-cut-into-sections",
+    "difficulty": "medium",
+    "premium": false,
+    "topic": "algorithms",
+    "solution": {
+        "python": true
+    }
+}
